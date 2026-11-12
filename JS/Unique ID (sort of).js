@@ -1,1 +1,1 @@
-id = (new Date()).getTime() + ''
+id = 'item_' + (new Date()).getTime()
