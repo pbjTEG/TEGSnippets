@@ -1,4 +1,4 @@
-var searchArgs = {};
+var searchParams = {};
 window.location.search.slice(1).split('&').forEach(function (arg) {
 
 	if (arg) {
