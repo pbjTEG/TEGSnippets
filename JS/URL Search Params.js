@@ -1,1 +1,1 @@
-const searchParams = new URLSearchParams(window.location.search);
+var searchParams = searchParams || new URLSearchParams(window.location.search);
