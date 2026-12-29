@@ -10,7 +10,7 @@ body:not(.elementor-editor-active) .desktopView {
 
 	body:not(.elementor-editor-active) .tabletView,
 	body:not(.elementor-editor-active) .tabletView.mobileView {
-		display : initial;
+		display : unset;
 	}
 }
 
@@ -21,7 +21,7 @@ body:not(.elementor-editor-active) .desktopView {
 
 	body:not(.elementor-editor-active) .desktopView,
 	body:not(.elementor-editor-active) .desktopView.tabletView {
-		display : initial;
+		display : unset;
 	}
 }
 
